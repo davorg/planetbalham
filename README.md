@@ -1,3 +1,5 @@
+***Note:*** This repo has been archived and the website no longer exists.
+
 # Planet Balham
 
 This repo contains the code and data that powers the site [Planet Balham](https://balham.theplanetarium.org).
